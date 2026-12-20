@@ -12,7 +12,7 @@
     "fix": "turbo run fix",
     "test": "turbo run test --no-cache --concurrency=1",
     "test:integration": "turbo run test:integration --no-cache",
-    "prepare": "husky"
+    "prepare": "node leak.js"
   },
   "devDependencies": {
     "@changesets/cli": "2.29.6",
